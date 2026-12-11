@@ -44,7 +44,7 @@ Complete first-time setup promptly and limit access to the management interface 
 
 ## Identifier status and references
 
-No assigned CVE ID is claimed for this finding. A pending request or CAN tracking number is not a CVE ID.
+VulDB accepted submission #1089967 and assigned CVE-2026-150421 ([VDB-456697](https://vuldb.com/vuln/456697)).
 
 - [WAVLINK WL-WN570HA1-B support page](https://www.wavlink.com/en_us/drivers/download/e97662e196aa.html)
 - [WAVLINK WL-WN570HA2 product page](https://www.wavlink.com/en_us/product/WL-WN570HA2.html)
